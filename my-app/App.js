@@ -3,26 +3,34 @@ import { StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
   return (
-    <View style={estilos.container}>
-      <Text style={estilos.titulo}>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+    <View style={estilos.contanier}>
+      <View style={estilos.area1}>
+        <Text style={estilos.font}>A</Text>
+        <Text style={estilos.font}>B</Text>
+        <Text style={estilos.font}>C</Text>
+        <Text style={estilos.font}>D</Text>
+      </View>
     </View>
   );
 }
 
 const estilos = StyleSheet.create({
-  container: {
+  contanier:{
     flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
+    backgroundColor: '#464444',
     justifyContent: 'center',
+    alignItems: 'center',
+    flexDirection: 'row'
   },
-  titulo:{
-    fontSize: 30,
-    fontWeight: 'bold',
-    color: '#a80e0e',
-    padding:20,
-    backgroundColor: '#e0e40c',
+  font:{
+    fontSize: 80,
+    backgroundColor: '#819c96',
+    margin:5
+  },
+  area1:{    
+    width: 370,
+    backgroundColor: '#f5f0f0',
+    flexDirection: 'row',
+    justifyContent: 'space-between'
   }
-  
 });
