@@ -1,36 +1,49 @@
-import { StatusBar } from 'expo-status-bar';
+import { Image } from 'expo-image';
 import { StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
   return (
-    <View style={estilos.contanier}>
-      <View style={estilos.area1}>
-        <Text style={estilos.font}>A</Text>
-        <Text style={estilos.font}>B</Text>
-        <Text style={estilos.font}>C</Text>
-        <Text style={estilos.font}>D</Text>
+    <View style={estilos.container}>
+      <View style={estilos.card}>
+        <Image
+          style={estilos.imagem}
+          source="https://img.icons8.com/doodle/1200/bart-simpson.jpg"        
+        />
+      </View>
+      <View style={estilos.infos}>
+
       </View>
     </View>
   );
 }
 
 const estilos = StyleSheet.create({
-  contanier:{
-    flex: 1,
-    backgroundColor: '#464444',
-    justifyContent: 'center',
+  container:{
+    flex:1,
+    backgroundColor: '#77e4db',
     alignItems: 'center',
-    flexDirection: 'row'
+    paddingTop: 10
   },
-  font:{
-    fontSize: 80,
-    backgroundColor: '#819c96',
-    margin:5
+  card:{
+    width: 250,
+    height: 250,
+    borderColor: '#000',
+    borderWidth: 5,
+    borderStyle: 'solid',
+    borderRadius: '50%',
+    padding:10,
+    zIndex:1
   },
-  area1:{    
-    width: 370,
-    backgroundColor: '#f5f0f0',
-    flexDirection: 'row',
-    justifyContent: 'space-between'
+  imagem:{
+    width: '100%',
+    height: '100%',
+    borderRadius: '50%'
+  },
+  infos:{
+    width: '90%',
+    height: 400,
+    backgroundColor: '#807e7e',
+    marginTop: -125,
+    zIndex: 0
   }
 });
